@@ -1,2 +1,2 @@
 # new project
-this project was created from locak system
+this project was created from locak system.
